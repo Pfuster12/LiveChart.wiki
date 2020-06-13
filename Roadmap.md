@@ -1,3 +1,2 @@
-## Roadmap
-
 - Add X Bounds support
+- Add colour customization
