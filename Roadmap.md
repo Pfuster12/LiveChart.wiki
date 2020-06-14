@@ -1,2 +1,4 @@
-- Add X Bounds support
+- Add X Bounds drawing support
+- Vertical Baseline support
+- Baseline appearance customization
 - Add colour customization
