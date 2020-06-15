@@ -1,6 +1,9 @@
+v1.2.0
+=======
+- Add X Bounds drawing support
+- Horizontal finger drag data point follow
+
 v1.1.0
 ========
-- Add X Bounds drawing support
-- Vertical Baseline support
-- Baseline appearance customization
-- Add colour customization
+- Appearance customization
+- Y bounds labels
